@@ -1,0 +1,24 @@
+{
+  "name": "recourse",
+  "displayName": "Recourse",
+  "version": "1.0.0",
+  "description": "Build software training courses and interactive simulations in Recourse from Cursor: plan storyboards, edit courses, publish share links, and export SCORM 1.2.",
+  "author": {
+    "name": "Recourse",
+    "email": "hello@recoursehq.com",
+    "url": "https://www.recoursehq.com"
+  },
+  "homepage": "https://www.recoursehq.com",
+  "license": "MIT",
+  "keywords": [
+    "training",
+    "e-learning",
+    "simulations",
+    "course-authoring",
+    "scorm",
+    "onboarding",
+    "lms",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "recourse": {
+      "url": "https://api.recoursehq.com/mcp",
+      "auth": {
+        "CLIENT_ID": "GqpXrcXG9hHxtqnlOJ5aTkPLT41RcVrM",
+        "scopes": [
+          "openid",
+          "offline_access"
+        ]
+      }
+    }
+  }
+}

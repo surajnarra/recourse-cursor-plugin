@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" role="img" aria-label="Recourse">
+  <title>Recourse</title>
+  <defs>
+    <linearGradient id="recourseBg" x1="0" y1="1254" x2="1254" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBEAC6"/>
+      <stop offset="52%" stop-color="#F8D5C9"/>
+      <stop offset="100%" stop-color="#C6C9D7"/>
+    </linearGradient>
+    <linearGradient id="recourseAccent" x1="302" y1="0" x2="942" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C1663A"/>
+      <stop offset="1" stop-color="#5F6D8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1254" height="1254" rx="240" fill="url(#recourseBg)"/>
+  <g fill="#1A1B21">
+    <rect x="303" y="365" width="190" height="70" rx="21"/>
+    <rect x="303" y="484" width="406" height="70" rx="21"/>
+    <rect x="302" y="604" width="539" height="70" rx="21"/>
+    <rect x="301" y="843" width="689" height="70" rx="21"/>
+  </g>
+  <rect x="302" y="724" width="640" height="70" rx="21" fill="url(#recourseAccent)"/>
+</svg>
