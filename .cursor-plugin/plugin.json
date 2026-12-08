@@ -9,6 +9,7 @@
     "url": "https://www.recoursehq.com"
   },
   "homepage": "https://www.recoursehq.com",
+  "repository": "https://github.com/surajnarra/recourse-cursor-plugin",
   "license": "MIT",
   "keywords": [
     "training",
